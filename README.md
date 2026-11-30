@@ -1,5 +1,6 @@
 ColiFilmDatabase
-ColiFilmDatabase is a curated database of biofilm-associated genes in Escherichia coli, formatted for screening genome assemblies with ABRicate.
+
+The ColiFilmDatabase is a curated database of biofilm-associated genes in Escherichia coli, formatted for screening genome assemblies with ABRicate.
 The database comprises 321 nucleotide sequenses encoding various biofilm-associated genes and can be used as a research tool to investigate biofilm related genotypes.
 
 Requirements:
